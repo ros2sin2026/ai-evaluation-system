@@ -1,0 +1,4 @@
+[
+  {"id":"reservation-v1","document":"시연용 주거상담 안내","article":"제2조","from":"2026-01-01","until":"2026-11-01","topic":"상담 예약 준비물","text":"가상단지A 상담 예약에는 희망 지역이 필요합니다."},
+  {"id":"reservation-v2","document":"시연용 주거상담 안내","article":"제2조","from":"2026-11-01","until":null,"topic":"상담 예약 준비물","text":"가상단지A 상담 예약에는 희망 지역과 면적이 필요합니다."}
+]
